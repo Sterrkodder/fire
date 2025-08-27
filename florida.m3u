@@ -1,0 +1,61 @@
+#EXTM3U
+
+#EXTINF:-1,ABC Miami (WPLG)
+http://live.wplg.stream/abcmiami.m3u8
+
+#EXTINF:-1,CBS Miami (WFOR)
+http://live.wfor.stream/cbsmiami.m3u8
+
+#EXTINF:-1,NBC Miami (WTVJ)
+http://live.wtvj.stream/nbcmiami.m3u8
+
+#EXTINF:-1,FOX Miami (WSVN)
+http://live.wsvn.stream/foxmiami.m3u8
+
+#EXTINF:-1,ABC Tampa (WFTS)
+http://live.wfts.stream/abctampa.m3u8
+
+#EXTINF:-1,CBS Tampa (WTSP)
+http://live.wtsp.stream/cbstampa.m3u8
+
+#EXTINF:-1,NBC Tampa (WFLA)
+http://live.wfla.stream/nbctampa.m3u8
+
+#EXTINF:-1,FOX Tampa (WTVT)
+http://live.wtvt.stream/foxtampa.m3u8
+
+#EXTINF:-1,ABC Orlando (WFTV)
+http://live.wftv.stream/abcorlando.m3u8
+
+#EXTINF:-1,CBS Orlando (WKMG)
+http://live.wkmg.stream/cbsorlando.m3u8
+
+#EXTINF:-1,NBC Orlando (WESH)
+http://live.wesh.stream/nbcorlando.m3u8
+
+#EXTINF:-1,FOX Orlando (WOFL)
+http://live.wofl.stream/foxorlando.m3u8
+
+#EXTINF:-1,ABC Jacksonville (WJXX)
+http://live.wjxx.stream/abcjax.m3u8
+
+#EXTINF:-1,CBS Jacksonville (WJAX)
+http://live.wjax.stream/cbsjax.m3u8
+
+#EXTINF:-1,NBC Jacksonville (WTLV)
+http://live.wtlv.stream/nbcjax.m3u8
+
+#EXTINF:-1,FOX Jacksonville (WFOX)
+http://live.wfox.stream/foxjax.m3u8
+
+#EXTINF:-1,ABC West Palm Beach (WPBF)
+http://live.wpbf.stream/abcwpb.m3u8
+
+#EXTINF:-1,CBS West Palm Beach (WPEC)
+http://live.wpec.stream/cbswpb.m3u8
+
+#EXTINF:-1,NBC West Palm Beach (WPTV)
+http://live.wptv.stream/nbcwpb.m3u8
+
+#EXTINF:-1,FOX West Palm Beach (WFLX)
+http://live.wflx.stream/foxwpb.m3u8
